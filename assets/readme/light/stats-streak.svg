@@ -108,7 +108,7 @@
 
   <!-- Column 1: Total Contributions -->
   <g transform="translate(76, 103)" text-anchor="middle">
-    <text x="0" y="-12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1d4ed8">5,462</text>
+    <text x="0" y="-12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1d4ed8">5,466</text>
     <text x="0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1d4ed8">Total Contributions</text>
     <text x="0" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#0f766e">Jan 1, 2023 - Present</text>
   </g>
@@ -125,9 +125,9 @@
         <animate attributeName="opacity" values="0.78;1;0.78" dur="2.2s" repeatCount="indefinite"/>
       </path>
     </g>
-    <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#7c3aed">13</text>
+    <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#7c3aed">14</text>
     <text x="0" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7c3aed">Current Streak</text>
-    <text x="0" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#0f766e">Nov 17 - Nov 29</text>
+    <text x="0" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#0f766e">Nov 17 - Nov 30</text>
   </g>
 
   <!-- Column 3: Longest Streak -->

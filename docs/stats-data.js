@@ -1,19 +1,19 @@
 window.PROFILE_STATS = {
-  "updatedAt": "2026-11-29T14:48:26.682Z",
+  "updatedAt": "2026-11-29T23:32:59.823Z",
   "stats": {
-    "stars": "315",
+    "stars": "320",
     "commits": "2.3k",
     "prs": "26",
     "issues": "5",
     "contribs": "18",
     "grade": "A-",
-    "ringDashOffset": 87.66785620342154
+    "ringDashOffset": 87.48948234213547
   },
   "streak": {
-    "totalContributions": "5,462",
+    "totalContributions": "5,466",
     "totalRange": "Jan 1, 2023 - Present",
-    "currentStreak": "13",
-    "currentRange": "Nov 17 - Nov 29",
+    "currentStreak": "14",
+    "currentRange": "Nov 17 - Nov 30",
     "longestStreak": "60",
     "longestRange": "Sep 17 - Nov 15"
   },
