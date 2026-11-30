@@ -1,16 +1,16 @@
 window.PROFILE_STATS = {
-  "updatedAt": "2026-11-30T05:19:56.486Z",
+  "updatedAt": "2026-11-30T17:53:24.239Z",
   "stats": {
-    "stars": "323",
+    "stars": "329",
     "commits": "2.3k",
     "prs": "26",
     "issues": "5",
     "contribs": "18",
     "grade": "A-",
-    "ringDashOffset": 87.39261563629665
+    "ringDashOffset": 87.21483198644404
   },
   "streak": {
-    "totalContributions": "5,466",
+    "totalContributions": "5,467",
     "totalRange": "Jan 1, 2023 - Present",
     "currentStreak": "14",
     "currentRange": "Nov 17 - Nov 30",
