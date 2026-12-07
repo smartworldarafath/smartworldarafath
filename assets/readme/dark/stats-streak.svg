@@ -126,9 +126,9 @@
         <animate attributeName="opacity" values="0.78;1;0.78" dur="2.2s" repeatCount="indefinite"/>
       </path>
     </g>
-    <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#bf91f3">19</text>
+    <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#bf91f3">0</text>
     <text x="0" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#bf91f3">Current Streak</text>
-    <text x="0" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#38bdae">Nov 17 - Dec 5</text>
+    <text x="0" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#38bdae">Dec 7</text>
   </g>
 
   <!-- Column 3: Longest Streak -->

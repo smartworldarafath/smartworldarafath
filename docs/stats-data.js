@@ -1,5 +1,5 @@
 window.PROFILE_STATS = {
-  "updatedAt": "2026-12-06T23:46:35.799Z",
+  "updatedAt": "2026-12-07T05:22:33.587Z",
   "stats": {
     "stars": "365",
     "commits": "4k",
@@ -12,8 +12,8 @@ window.PROFILE_STATS = {
   "streak": {
     "totalContributions": "6,896",
     "totalRange": "Jan 1, 2023 - Present",
-    "currentStreak": "19",
-    "currentRange": "Nov 17 - Dec 5",
+    "currentStreak": "0",
+    "currentRange": "Dec 7",
     "longestStreak": "60",
     "longestRange": "Sep 17 - Nov 15"
   },
