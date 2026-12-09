@@ -111,7 +111,7 @@
   <!-- Liquid Glass Stacked Language Track -->
   <rect x="28" y="58" width="384" height="11" rx="5.5" fill="rgba(255,255,255,0.08)"/>
   <g clip-path="url(#lg_barClip)">
-    <rect x="28.00" y="58" width="345.91" height="11" fill="#858585"/><rect x="373.91" y="58" width="21.31" height="11" fill="#b07219"/><rect x="395.22" y="58" width="7.03" height="11" fill="#f34b7d"/><rect x="402.25" y="58" width="3.76" height="11" fill="#A97BFF"/><rect x="406.01" y="58" width="3.26" height="11" fill="#00B4AB"/><rect x="409.27" y="58" width="2.73" height="11" fill="#3178c6"/>
+    <rect x="28.00" y="58" width="344.41" height="11" fill="#858585"/><rect x="372.41" y="58" width="23.16" height="11" fill="#b07219"/><rect x="395.56" y="58" width="6.91" height="11" fill="#f34b7d"/><rect x="402.48" y="58" width="3.69" height="11" fill="#A97BFF"/><rect x="406.16" y="58" width="3.19" height="11" fill="#00B4AB"/><rect x="409.35" y="58" width="2.65" height="11" fill="#3178c6"/>
     <rect x="28" y="58" width="384" height="11" fill="url(#lg_barSheen)"/>
   </g>
   <rect x="28" y="58" width="384" height="11" rx="5.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="0.8"/>
@@ -121,32 +121,32 @@
         <g transform="translate(28, 104)">
           <circle cx="6" cy="-4.5" r="5.5" fill="#858585"/>
           <circle cx="4.5" cy="-6" r="1.8" fill="#ffffff" opacity="0.45"/>
-          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Smali 90.09%</text>
+          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Smali 89.68%</text>
         </g>
         <g transform="translate(28, 132)">
           <circle cx="6" cy="-4.5" r="5.5" fill="#b07219"/>
           <circle cx="4.5" cy="-6" r="1.8" fill="#ffffff" opacity="0.45"/>
-          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Java 5.55%</text>
+          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Java 6.03%</text>
         </g>
         <g transform="translate(28, 160)">
           <circle cx="6" cy="-4.5" r="5.5" fill="#f34b7d"/>
           <circle cx="4.5" cy="-6" r="1.8" fill="#ffffff" opacity="0.45"/>
-          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">C++ 1.83%</text>
+          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">C++ 1.80%</text>
         </g>
   
         <g transform="translate(224, 104)">
           <circle cx="6" cy="-4.5" r="5.5" fill="#A97BFF"/>
           <circle cx="4.5" cy="-6" r="1.8" fill="#ffffff" opacity="0.45"/>
-          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Kotlin 0.98%</text>
+          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Kotlin 0.96%</text>
         </g>
         <g transform="translate(224, 132)">
           <circle cx="6" cy="-4.5" r="5.5" fill="#00B4AB"/>
           <circle cx="4.5" cy="-6" r="1.8" fill="#ffffff" opacity="0.45"/>
-          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Dart 0.85%</text>
+          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">Dart 0.83%</text>
         </g>
         <g transform="translate(224, 160)">
           <circle cx="6" cy="-4.5" r="5.5" fill="#3178c6"/>
           <circle cx="4.5" cy="-6" r="1.8" fill="#ffffff" opacity="0.45"/>
-          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">TypeScript 0.71%</text>
+          <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#38bdae">TypeScript 0.69%</text>
         </g>
 </svg>
