@@ -1,0 +1,39 @@
+name: Update Repo Total Visits Badges
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-visits:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch traffic views and regenerate Visits SVGs
+        env:
+          TRAFFIC_PAT: ${{ secrets.TRAFFIC_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update_repo_visits.js
+
+      - name: Commit updated visits data and SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/repo-visits.json assets/visits/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(visits): update live repository total visits badges"
+            git push
+          else
+            echo "No visit count changes to commit."
+          fi
