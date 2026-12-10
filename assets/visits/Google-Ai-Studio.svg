@@ -5,7 +5,7 @@
     <rect x="68" width="46" height="28" fill="#8b5cf6"/>
   </g>
   <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
-    <text transform="scale(.1)" x="340.0" y="175" textLength="460" fill="#fff">VISITS</text>
-    <text transform="scale(.1)" x="910.0" y="175" textLength="260" fill="#fff" font-weight="bold">41</text>
+    <text transform="scale(.1)" x="340" y="175" textLength="460" fill="#fff">VISITS</text>
+    <text transform="scale(.1)" x="910" y="175" textLength="260" fill="#fff" font-weight="bold">41</text>
   </g>
 </svg>
