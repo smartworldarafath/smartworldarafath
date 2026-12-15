@@ -1,13 +1,13 @@
 window.PROFILE_STATS = {
-  "updatedAt": "2026-12-14T23:59:01.204Z",
+  "updatedAt": "2026-12-15T18:45:39.360Z",
   "stats": {
-    "stars": "520",
+    "stars": "535",
     "commits": "7.5k",
     "prs": "26",
     "issues": "5",
     "contribs": "19",
     "grade": "A-",
-    "ringDashOffset": 74.46773579169934
+    "ringDashOffset": 74.2362280868754
   },
   "streak": {
     "totalContributions": "10,420",
@@ -32,8 +32,8 @@ window.PROFILE_STATS = {
     },
     {
       "name": "C++",
-      "percent": "1.71%",
-      "widthPct": 1.71,
+      "percent": "1.70%",
+      "widthPct": 1.7,
       "color": "#f34b7d"
     },
     {
