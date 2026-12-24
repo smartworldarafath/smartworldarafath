@@ -1,13 +1,13 @@
 window.PROFILE_STATS = {
-  "updatedAt": "2026-12-24T12:59:07.109Z",
+  "updatedAt": "2026-12-24T22:22:13.413Z",
   "stats": {
-    "stars": "746",
+    "stars": "759",
     "commits": "9.2k",
     "prs": "31",
     "issues": "5",
     "contribs": "22",
     "grade": "A-",
-    "ringDashOffset": 68.60027317230225
+    "ringDashOffset": 68.46597595003269
   },
   "streak": {
     "totalContributions": "10,451",
@@ -20,8 +20,8 @@ window.PROFILE_STATS = {
   "langs": [
     {
       "name": "Smali",
-      "percent": "90.20%",
-      "widthPct": 90.2,
+      "percent": "90.19%",
+      "widthPct": 90.19,
       "color": "#858585"
     },
     {
@@ -38,8 +38,8 @@ window.PROFILE_STATS = {
     },
     {
       "name": "Kotlin",
-      "percent": "0.91%",
-      "widthPct": 0.91,
+      "percent": "0.93%",
+      "widthPct": 0.93,
       "color": "#A97BFF"
     },
     {
