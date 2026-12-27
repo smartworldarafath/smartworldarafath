@@ -1,33 +1,33 @@
 window.PROFILE_STATS = {
-  "updatedAt": "2026-12-27T12:24:17.125Z",
+  "updatedAt": "2026-12-27T21:43:05.672Z",
   "stats": {
-    "stars": "817",
-    "commits": "11.1k",
+    "stars": "833",
+    "commits": "11.4k",
     "prs": "31",
     "issues": "6",
     "contribs": "22",
     "grade": "A-",
-    "ringDashOffset": 67.52315358890262
+    "ringDashOffset": 67.43207969248921
   },
   "streak": {
-    "totalContributions": "11,977",
+    "totalContributions": "12,275",
     "totalRange": "Jan 1, 2023 - Present",
-    "currentStreak": "3",
-    "currentRange": "Dec 24 - Dec 26",
+    "currentStreak": "5",
+    "currentRange": "Dec 24 - Dec 28",
     "longestStreak": "60",
     "longestRange": "Sep 17 - Nov 15"
   },
   "langs": [
     {
       "name": "Smali",
-      "percent": "90.16%",
-      "widthPct": 90.16,
+      "percent": "90.04%",
+      "widthPct": 90.04,
       "color": "#858585"
     },
     {
       "name": "Java",
-      "percent": "5.77%",
-      "widthPct": 5.77,
+      "percent": "5.76%",
+      "widthPct": 5.76,
       "color": "#b07219"
     },
     {
@@ -38,20 +38,20 @@ window.PROFILE_STATS = {
     },
     {
       "name": "Kotlin",
-      "percent": "0.93%",
-      "widthPct": 0.93,
+      "percent": "0.92%",
+      "widthPct": 0.92,
       "color": "#A97BFF"
     },
     {
       "name": "Dart",
-      "percent": "0.79%",
-      "widthPct": 0.79,
+      "percent": "0.92%",
+      "widthPct": 0.92,
       "color": "#00B4AB"
     },
     {
       "name": "TypeScript",
-      "percent": "0.66%",
-      "widthPct": 0.66,
+      "percent": "0.65%",
+      "widthPct": 0.65,
       "color": "#3178c6"
     }
   ],
